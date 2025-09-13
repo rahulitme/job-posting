@@ -1,0 +1,52 @@
+/* Wrapper background */
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #dbeafe, #ede9fe, #fce7f3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* White box container */
+.container-box {
+  width: 100%;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  padding: 2rem;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #eee;
+  justify-content: center;
+}
+
+/* Links */
+.nav-link {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #444;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background: #f0f0f0;
+  color: #000;
+}
+
+/* Active state (if needed) */
+.nav-link.active {
+  background: linear-gradient(to right, #c7d2fe, #fbcfe8);
+  color: #222;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

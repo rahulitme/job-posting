@@ -1,0 +1,9 @@
+$color1: rgb(188, 126, 119);
+$color2: rgb(11, 223, 44);
+
+body{
+    background-color: $color1;
+    h1{
+        color: $color2;
+    }
+}
